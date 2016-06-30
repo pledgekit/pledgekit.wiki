@@ -20,6 +20,11 @@ Actual decimal value of the dollar value. Might want to be able to make currency
 ##### Receipt given
 Yes or no and a date?
 
+#### Categories
+0 or more single or multi-word classifications of a product.
+
+Example: Men, Women, Sporting Goods, Toys, Clothing
+
 ##### Notes
 Just like description but just a note about the item]
 
@@ -32,6 +37,6 @@ Timestamp of when it was created
 ##### Modified By
 Logged in user who created the item
 
-#### Modified
+##### Modified
 Timestamp of when it was updated
 
