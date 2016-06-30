@@ -2,36 +2,36 @@
 
 ## Inventory
 
-### Name
+##### Name
 Umm.. 
 
-### Description
+##### Description
 Linger text to describe in detail the inventory item
 
-### Price
+##### Price
 Actual decimal value of the dollar value. Might want to be able to make currency change-able in the future. Keep it USD for now, just make it extensible
 
-### Donor Info
+##### Donor Info
 * Name (first and last)
 * email 
 * phone
 * addresss
 
-### Receipt given
+##### Receipt given
 Yes or no and a date?
 
-### Notes
+##### Notes
 Just like description but just a note about the item]
 
-### Created By
+##### Created By
 Logged in user who created the item
 
-### Created
+##### Created
 Timestamp of when it was created
 
-### Modified By
+##### Modified By
 Logged in user who created the item
 
-## Modified
+#### Modified
 Timestamp of when it was updated
 
