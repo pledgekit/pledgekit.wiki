@@ -1,6 +1,6 @@
 # Model
 
-## Inventory
+## Goods
 
 ##### Name
 Umm.. 
